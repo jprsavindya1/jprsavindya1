@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>Software Engineering Undergraduate @ NSBM Green University</strong><br/>
+  <strong>Software Engineering Graduated @ NSBM Green University</strong><br/>
   <strong>Intern Software Engineer @ Sri Lanka Ports Authority (SLPA)</strong><br/>
   <sub>Passionate about building robust software systems, desktop applications, and modern web solutions.</sub>
 </p>
